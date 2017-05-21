@@ -5,7 +5,8 @@
 * Асылгареев Рустам - full-stack, team-leader
 * Акберова Регина - дизайн, project manager
 * Гатин Альберт - front-end
- Стек технологий:
+
+# Стек технологий:
 * .NET Core
 * MS SQL Server 2012
 * Bootstrap
